@@ -1,6 +1,6 @@
 [Українська](README.uk.md) | [English](README.md)
 
-# Аналіз глобальних продажів
+# Global Sales Data Analysis
 
 Python • Pandas • NumPy • Matplotlib • Seaborn • SciPy • Google Colab • Data Cleaning • EDA • Statistical Analysis • Data Visualization
 
