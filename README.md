@@ -64,9 +64,13 @@ Data grouping and aggregation were performed using Pandas, while Matplotlib and 
 
 Additional calculations included profit per unit sold and profitability analysis by product category and country. This made it possible to compare not only absolute financial results but also the relative profitability of different sales segments.
 
+![Category Profitability](screenshots/category_profitability.png)
+
 ### 5. Order-to-Shipment Time Analysis
 
 The distribution of the time between order placement and shipment was examined using a histogram. Average order-to-shipment times were compared across product categories, regions, and countries.
+
+<img src="screenshots/distribution_of_shipping_time.png" width="400">
 
 The 10 countries with the shortest and the 10 countries with the longest average order-to-shipment times were also identified. The number of orders used in each calculation is displayed next to the average values in the charts. This helps account for differences in the number of observations when comparing groups.
 
@@ -75,6 +79,7 @@ Among the countries analyzed, Croatia had the shortest average order-to-shipment
 ### 6. Analysis of the Relationship Between Profit and Order-to-Shipment Time
 
 A scatter plot was created to investigate the relationship between order-to-shipment time and profit for individual orders.
+<img src="screenshots/profit_vs%20_shipping_time.png" width="700">
 
 The Pearson correlation coefficient, coefficient of determination (R²), and p-value were calculated. Additionally, Spearman's rank correlation was performed, including its corresponding p-value.
 
@@ -91,10 +96,13 @@ Both coefficients indicate a very weak positive relationship between the variabl
 ### 7. Time Trend Analysis
 
 The company's revenue trends were examined by month and year, as well as by product category, country, and geographical region. Line charts were created to visualize the results, including interactive charts that allow users to select a product category or country. The 10 countries with the highest total revenue over the analyzed period were selected for further analysis.
+![Annual Revenue by Country](screenshots/annual_revenue_by_country.png)
 
 To examine monthly revenue fluctuations, average revenue was calculated for each calendar month using complete years from 2010 to 2016. The highest average monthly revenue was observed in June (21.32 million), December (21.01 million), and March (20.94 million), while the lowest values were recorded in April (14.34 million) and October (15.40 million). However, the heatmap showed that the months with the highest revenue varied from year to year. No clear recurring monthly seasonality was identified in the analyzed data.
+![Monthly Revenue by Year](screenshots/monthly_revenue_by_year.png)
 
 Sales distribution by day of the week was also examined using bar charts. Potential weekly seasonality across product categories was investigated using a heatmap showing the share of sales by weekday and year. No consistent recurring weekly pattern was identified for most product categories.
+![Orders by Weekday](screenshots/order_by_weekday.png)
 
 In terms of weekdays, Monday had the highest total revenue, Friday had the highest average revenue per order, while Sunday had the highest number of orders and the lowest average revenue per order.
 
