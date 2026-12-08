@@ -100,27 +100,19 @@ In terms of weekdays, Monday had the highest total revenue, Friday had the highe
 
 The 2017 data covers only the period up to July 23. Therefore, it was excluded from the comparison of average monthly revenue across complete years and should not be directly compared with full-year results.
 
-## 📌 Conclusions and Business Recommendations
+## 📌 Key Findings & Business Insights
 
-Based on the analysis of **1,328 orders across 45 countries and 12 product categories**, total company revenue amounted to **1.70 billion**, profit reached **501.43 million**, and the overall profit margin was **29.46%**.
+The analysis of **1,328 orders across 45 countries and 12 product categories** revealed total revenue of **1.70 billion**, total profit of **501.43 million**, and an overall profit margin of **29.46%**.
 
-**Key findings and recommendations:**
+Key findings:
 
-1. **Investigate the factors behind lower profitability in Office Supplies and Meat.** Office Supplies generates the highest revenue (402.21 million) but has a profit margin of 19.39%, which is below the company's overall margin. Meat has an even lower profit margin of 13.56%. A product-level analysis of revenue, costs, and profit could help identify items that have the greatest impact on the profitability of these categories. For comparison, Clothes has the highest profit margin (67.2%), while Cosmetics generates the highest total profit (92.72 million).
+1. **Differences in product category profitability.** Office Supplies generated the highest revenue (402.2 million), but its profit margin was relatively low (19.39%). Meat had the lowest margin (13.56%), while Clothes achieved the highest (67.2%). This highlights opportunities to investigate product-level costs and profitability.
 
-2. **Evaluate the economics of the Fruits category, taking profit per unit into account.** Fruits ranks third in units sold (591.7 thousand) but has the lowest total revenue (5.52 million) and profit (1.43 million). Profit per unit sold is 2.41, while the category's profit margin is 25.83%. These figures do not automatically indicate that the category is inefficient, as products across categories may differ in units of measurement, prices, and sales characteristics. It would be useful to examine the prices, costs, and product mix within Fruits to identify opportunities to improve profit.
+2. **Geographic concentration of revenue.** Europe accounted for **88.5% of total revenue** (1,505.65 million), confirming its dominant role in the company's sales. Other regions offer opportunities for further market analysis and potential expansion.
 
-3. **Investigate the reasons behind the revenue decline in 2015–2016.** Following growth in 2010–2012, revenue declined in 2013, partially recovered in 2014, and decreased again in 2015–2016. It is recommended to compare performance across product categories and countries, focusing separately on the number of orders and average revenue per order. This could help determine whether the decline was associated with fewer purchases or lower order values.
+3. **Sales channel performance.** Offline sales generated slightly higher revenue and profit than online sales, while the online channel had a marginally higher profit margin (29.9% vs. 29.1%). This suggests that sales channels should be evaluated using profitability and operational costs, not revenue alone.
 
-4. **Evaluate countries using a combination of financial metrics.** The Czech Republic has the highest revenue (53.5 million), Andorra has the highest absolute profit (15.4 million), and Denmark has the highest profit margin (35.7%). A leading position in revenue does not necessarily mean the highest profit or profit margin. Before changing sales priorities or allocating marketing resources, it would be useful to examine the product category mix and cost structure in countries with the highest revenue and in countries with high profit margins.
-
-5. **Consider the concentration of sales in Europe and evaluate opportunities in other markets.** Europe accounts for 88.5% of total company revenue (1,505.65 million out of 1,702.13 million). This share is calculated using total company revenue, including revenue from 82 orders with an unknown region. Europe's profit amounts to 448.56 million. Before expanding in Asia, countries in the region should be compared by revenue, profit, and units sold to identify specific markets with development potential.
-
-6. **Avoid reallocating resources between sales channels based solely on absolute performance metrics.** The offline channel generated higher revenue (872 million versus 830 million) and profit (253 million versus 248 million), while the online channel had a slightly higher profit margin — 29.9% compared with 29.1% for the offline channel. Before changing the marketing budget allocation, it would be useful to compare average revenue per order and customer acquisition and servicing costs for each channel.
-
-7. **Explore opportunities to optimize order fulfillment and weekday operations.** Average order-to-shipment time varies across countries: 18.4 days in Croatia (17 orders) and 32.6 days in Hungary (25 orders). Comparing logistics conditions and processes in these countries may help identify possible reasons for the difference, while taking the number of orders into account. At the same time, correlation analysis revealed a very weak positive relationship between order-to-shipment time and profit (Pearson: 0.0603; Spearman: 0.0581). Therefore, the available data do not support the conclusion that reducing order-to-shipment time on its own would increase profit. By weekday, Monday has the highest total revenue, Friday has the highest average revenue per order, while Sunday has the highest number of orders and the lowest average revenue per order. The order composition and product categories sold on these days should be examined before changing work schedules or launching special offers.
-
-8. **Consider differences in average monthly revenue when planning sales activities.** Across complete years from 2010 to 2016, the highest average monthly revenue was recorded in June (21.32 million), while the lowest was recorded in April (14.34 million). However, the heatmap showed that the months with the highest revenue varied from year to year, indicating no clear recurring monthly seasonality. Comparing the number of orders and average revenue per order across months could help better understand these fluctuations. These findings may inform sales planning but should not be treated as evidence of stable seasonal demand.
+4. **Revenue trends and seasonality.** Revenue declined in 2015–2016 after earlier growth. Monthly revenue varied across years, with no consistent seasonal pattern identified. Further analysis of order volume and average order value could help explain these fluctuations.
 
 ## 📌 Results
 
