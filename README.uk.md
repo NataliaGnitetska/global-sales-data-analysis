@@ -80,7 +80,7 @@ Python • Pandas • NumPy • Matplotlib • Seaborn • SciPy • Google Cola
 
 Для дослідження зв'язку між часом відвантаження та прибутком окремих замовлень побудовано точковий графік.
 
-<img src="screenshots/profit_vs%20_shipping_time.png" width="1000">
+<img src="screenshots/profit_vs%20_shipping_time.png" width="700">
 
 Обчислено коефіцієнт кореляції Пірсона, коефіцієнт детермінації (R²) і p-value. Додатково проведено ранговий кореляційний аналіз за Спірменом з обчисленням відповідного p-value.
 
