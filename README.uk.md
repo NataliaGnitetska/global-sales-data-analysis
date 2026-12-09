@@ -14,6 +14,10 @@ Python • Pandas • NumPy • Matplotlib • Seaborn • SciPy • Google Cola
 
 Дослідити діяльність компанії на основі історичних даних про продажі, визначити ключові показники ефективності, виявити тенденції та закономірності й сформулювати рекомендації, які можуть допомогти в ухваленні бізнес-рішень.
 
+## 📌 Google Colab
+
+[Open the notebook in Google Colab](https://colab.research.google.com/drive/1JS7ymyhZR2019XzjrTLLvNPMExVO_fQt?usp=sharing)
+
 ## 📌 Дані
 
 Для аналізу використовуються три таблиці:
