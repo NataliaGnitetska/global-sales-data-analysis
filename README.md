@@ -14,6 +14,10 @@ The project covers data preparation and integration, analysis of key sales metri
 
 To analyze the company's performance using historical sales data, identify key performance indicators, discover trends and patterns, and develop recommendations to support business decision-making.
 
+## 📌 Google Colab
+
+[Open the notebook in Google Colab](https://colab.research.google.com/drive/1JS7ymyhZR2019XzjrTLLvNPMExVO_fQt?usp=sharing)
+
 ## 📌 Dataset
 
 The analysis uses three tables:
